@@ -1,0 +1,20 @@
+app:
+  candidate:
+    name: "Anmol Kumar Singh"
+    regNo: "22BCE2077"
+    email: "anmolsingh14704@gmail.com"
+
+
+  sqlDialect: "POSTGRES"
+
+
+  outputDir: "./data"
+
+endpoints:
+  generateWebhook: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
+  submitWebhook: "https://bfhldevapigw.healthrx.co.in/hiring/testWebhook/JAVA"
+
+logging:
+  level:
+    root: INFO
+    com.example.bfhl: DEBUG
